@@ -1,0 +1,305 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LORA — Luxury Perfume Collection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement" role="status" aria-live="polite">
+    <div class="announcement__inner">
+      <span class="announcement__label">LORA Privileges</span>
+      <span id="announcementText" class="announcement__text">Free luxury sample with every order</span>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="#top" aria-label="LORA home">
+        <img src="/images/lora-logo.png" alt="LORA logo" />
+        <span class="logo__text">LORA</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-controls="navMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav__actions">
+        <button class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><line x1="16.65" y1="16.65" x2="21" y2="21" /></svg>
+        </button>
+        <button class="icon-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-9.5-8.6A5.2 5.2 0 0 1 12 5a5.2 5.2 0 0 1 9.5 6.4C19 15.4 12 20 12 20z" /></svg>
+        </button>
+        <button class="icon-btn" aria-label="Bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.2 12H7.2L6 8z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
+        </button>
+        <a class="btn btn--dark" href="#collection">Shop Now</a>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="navMenu" aria-hidden="true">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#notes">Notes</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn--primary" href="#collection">Shop Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero__glow hero__glow--one"></div>
+      <div class="hero__glow hero__glow--two"></div>
+      <div class="hero__inner">
+        <div class="hero__content" data-animate>
+          <p class="eyebrow">A Modern House of Fragrance</p>
+          <h1>A Scent of Timeless Elegance</h1>
+          <p class="lead">LORA crafts perfumes for graceful, modern women. Each bottle is a luminous expression of soft florals, warm amber, and delicate musk.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#collection">Shop Collection</a>
+            <a class="btn btn--ghost" href="#about">Discover the Story</a>
+          </div>
+          <div class="trust-row">
+            <div class="trust-item">Free returns within 30 days</div>
+            <div class="trust-item">Complimentary luxury sample</div>
+            <div class="trust-item">Curated scent consultation</div>
+          </div>
+        </div>
+        <div class="hero__visual" data-animate>
+          <div class="hero__image-wrap">
+        <img src="/images/lora-perfume-1.png" alt="LORA signature perfume bottle" />
+          </div>
+          <div class="hero__model">
+            <img src="/images/lora-perfume-2.png" alt="LORA perfume styled in soft light" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection -->
+    <section id="collection" class="section section--soft">
+      <div class="section__header" data-animate>
+        <p class="eyebrow">Featured Collection</p>
+        <h2>The LORA Collection</h2>
+        <p class="section__sub">Three signature compositions that balance romance, depth, and modern elegance.</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="product-card" data-animate>
+          <img src="/images/lora-perfume-1.png" alt="LORA Essence perfume" />
+          <div class="product-card__content">
+            <h3>LORA Essence</h3>
+            <p class="product-card__desc">Bright pear and bergamot settle into jasmine and creamy musk.</p>
+            <div class="product-card__notes">Pear • Jasmine • Soft Musk</div>
+            <div class="product-card__footer">
+              <span class="price">$132</span>
+              <a class="btn btn--mini" href="#contact">Shop</a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-animate>
+          <img src="/images/lora-perfume-2.png" alt="LORA Velvet Rose perfume" />
+          <div class="product-card__content">
+            <h3>LORA Velvet Rose</h3>
+            <p class="product-card__desc">A romantic blend of rose petals, peony, and warm amber.</p>
+            <div class="product-card__notes">Rose • Peony • Amber</div>
+            <div class="product-card__footer">
+              <span class="price">$148</span>
+              <a class="btn btn--mini" href="#spotlight">Shop</a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-animate>
+          <img src="/images/lora-perfume-1.png" alt="LORA Noire perfume" />
+          <div class="product-card__content">
+            <h3>LORA Noire</h3>
+            <p class="product-card__desc">Dark vanilla, pink pepper, and velvety woods in harmony.</p>
+            <div class="product-card__notes">Pink Pepper • Vanilla • Sandalwood</div>
+            <div class="product-card__footer">
+              <span class="price">$155</span>
+              <a class="btn btn--mini" href="#contact">Shop</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section id="about" class="section">
+      <div class="split" data-animate>
+        <div class="split__media">
+          <img src="/images/lora-perfume-2.png" alt="LORA atelier" />
+        </div>
+        <div class="split__content">
+          <p class="eyebrow">The Story</p>
+          <h2>Born from Modern Femininity</h2>
+          <p>LORA was imagined as a quiet luxury house: refined, sensorial, and deeply personal. Each fragrance is composed by artisan perfumers who balance rare florals with luminous resins and soft, skin-like musks.</p>
+          <p>Our craft celebrates elegance without excess, capturing the memory of warm light on silk and the confidence of a signature scent.</p>
+          <p class="quote">“Perfume should linger like a graceful whisper.”</p>
+          <a class="btn btn--ghost" href="#notes">Explore the Notes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fragrance Notes -->
+    <section id="notes" class="section section--soft">
+      <div class="section__header" data-animate>
+        <p class="eyebrow">Fragrance Notes</p>
+        <h2>A Harmonious Scent Journey</h2>
+      </div>
+      <div class="notes-grid">
+        <div class="note-card" data-animate>
+          <h3>Top Notes</h3>
+          <p>Bergamot, pear, pink pepper</p>
+        </div>
+        <div class="note-card" data-animate>
+          <h3>Heart Notes</h3>
+          <p>Rose, jasmine, peony</p>
+        </div>
+        <div class="note-card" data-animate>
+          <h3>Base Notes</h3>
+          <p>Amber, vanilla, white musk</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose LORA -->
+    <section class="section">
+      <div class="section__header" data-animate>
+        <p class="eyebrow">Why LORA</p>
+        <h2>Luxury Details, Thoughtfully Made</h2>
+      </div>
+      <div class="grid grid--4">
+        <div class="icon-card" data-animate>
+          <div class="icon-card__icon">⏳</div>
+          <h3>Long-Lasting</h3>
+          <p>Elegant sillage that stays with you through the evening.</p>
+        </div>
+        <div class="icon-card" data-animate>
+          <div class="icon-card__icon">✦</div>
+          <h3>Premium Ingredients</h3>
+          <p>Rare florals and warm resins sourced with care.</p>
+        </div>
+        <div class="icon-card" data-animate>
+          <div class="icon-card__icon">❍</div>
+          <h3>Elegant Bottles</h3>
+          <p>Minimalist silhouettes with refined golden accents.</p>
+        </div>
+        <div class="icon-card" data-animate>
+          <div class="icon-card__icon">🎁</div>
+          <h3>Gift-Worthy</h3>
+          <p>Presented in soft-touch packaging and satin ribbons.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Seller Spotlight -->
+    <section id="spotlight" class="section spotlight">
+      <div class="spotlight__badge" aria-label="Best Seller">Best Seller</div>
+      <div class="spotlight__inner" data-animate>
+        <div class="spotlight__media">
+          <img src="/images/lora-perfume-2.png" alt="LORA Velvet Rose" />
+        </div>
+        <div class="spotlight__content">
+          <p class="eyebrow">Spotlight</p>
+          <h2>LORA Velvet Rose</h2>
+          <div class="rating">★★★★★ <span>4.9 (1,248 reviews)</span></div>
+          <p>Soft petals, deep amber, and creamy vanilla create a romantic signature that feels both modern and timeless.</p>
+          <div class="spotlight__price">$148</div>
+          <a class="btn btn--primary" href="#contact">Add to Bag</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="section section--soft">
+      <div class="section__header" data-animate>
+        <p class="eyebrow">Client Reviews</p>
+        <h2>Loved by Fragrance Enthusiasts</h2>
+      </div>
+      <div class="grid grid--3">
+        <figure class="testimonial" data-animate>
+          <blockquote>“Velvet Rose feels like a silk dress in perfume form. It’s delicate yet unforgettable.”</blockquote>
+          <figcaption>Amelia S. • ★★★★★</figcaption>
+        </figure>
+        <figure class="testimonial" data-animate>
+          <blockquote>“The bottle is stunning and the scent lasts beautifully on my skin.”</blockquote>
+          <figcaption>Farah M. • ★★★★★</figcaption>
+        </figure>
+        <figure class="testimonial" data-animate>
+          <blockquote>“I’ve never received so many compliments. LORA Essence is now my signature.”</blockquote>
+          <figcaption>Jade R. • ★★★★★</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Luxury CTA Banner -->
+    <section class="cta" id="contact">
+      <div class="cta__inner" data-animate>
+        <h2>Find the fragrance that becomes your signature</h2>
+        <p>Receive a curated sample set with every first purchase.</p>
+        <a class="btn btn--dark" href="#collection">Explore LORA</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <div class="logo logo--small">
+          <img src="/images/lora-logo.png" alt="LORA logo" />
+          <span class="logo__text">LORA</span>
+        </div>
+        <p>Luxury fragrances designed for modern elegance and soft sensuality.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#notes">Notes</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Concierge: +1 (800) 555-8277</li>
+          <li>Email: hello@lora-parfums.com</li>
+          <li>Mon–Sat: 9am–7pm</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Receive private releases and exclusive drops.</p>
+        <div class="newsletter">
+          <input type="email" placeholder="Your email" aria-label="Email address" />
+          <button class="btn btn--mini">Join</button>
+        </div>
+        <div class="socials">
+          <span>Instagram</span>
+          <span>Pinterest</span>
+          <span>TikTok</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">© 2026 LORA Parfums. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
